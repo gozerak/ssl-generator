@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    color-scheme: light dark;
+  }
+
+  body {
+    @apply min-h-screen bg-white text-zinc-950 antialiased dark:bg-black dark:text-zinc-50;
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
+      Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  }
+}

@@ -1,0 +1,14 @@
+diff --git a/node_modules/acme-client/src/axios.js b/node_modules/acme-client/src/axios.js
+index b62c92b..fa5d697 100644
+--- a/node_modules/acme-client/src/axios.js
++++ b/node_modules/acme-client/src/axios.js
+@@ -113,6 +113,9 @@ instance.interceptors.response.use(null, async (error) => {
+     }
+ 
+     /* Validate and return response */
++    if (!response) {
++        return Promise.reject(error);
++    }
+     return validateStatus(response);
+ });
+ 
